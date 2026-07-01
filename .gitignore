@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.DS_Store
+
+# Model weights & data — use HuggingFace git-lfs for large model files, don't commit raw
+*.pt
+*.pth
+*.onnx
+data/
+*.zip
