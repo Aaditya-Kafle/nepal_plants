@@ -43,7 +43,7 @@ shows an "uncertain — treat as a guess" state instead. This is deliberate: an
 unsure model must never display a confident "Safe" verdict.
 
 
-Merging the model (ML / RAG teammate)
+Merging the model 
 
 You only touch two files:
 
@@ -53,6 +53,6 @@ inference.py — replace the body of identify_plant() with:
 
 python  
     # 1. tensor = preprocess(image_bytes)
-    # 2. species, confidence = classifier.predict(tensor)   # the .pt model
-    # 3. info = rag_lookup(species)                          # ChromaDB + Groq
+    # 2. species, confidence = classifier.predict(tensor)   
+    # 3. info = rag_lookup(species)                          
     # 4. return a dict matching the contract above
